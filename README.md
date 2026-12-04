@@ -37,3 +37,7 @@ npm run dev
 ```sh
 npm run build
 ```
+
+---
+
+Built by [Egytronic](https://egytronic.pages.dev/) — Youssef Khamis Ibrahim
