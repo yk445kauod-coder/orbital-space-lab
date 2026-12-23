@@ -4,7 +4,7 @@ A NASA Space Apps Challenge 2026 project. IGNIS is a mission-control dashboard f
 
 ## Fork
 
-This repository is a **fork** of [azura-anime](https://github.com/yk445kauod-coder/lava-web-app). The original project's name and scope were replaced entirely by this rebuild — the fork exists because IGNIS grew out of that codebase.
+IGNIS grew out of an earlier research-assistant codebase of mine. That codebase is now a private repository, so it cannot be linked; nothing in this one is inherited from a third party.
 
 ## The rebuild
 
