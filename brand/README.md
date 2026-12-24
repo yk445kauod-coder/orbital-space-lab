@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-A body and its orbit: microgravity is a system, not a scene.
+Lettermark `IG`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

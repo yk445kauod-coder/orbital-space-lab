@@ -11,9 +11,8 @@
     <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
   </g>
   <g transform="translate(88 128) scale(2.5)">
-    <circle cx="64" cy="64" r="18" fill="#f97316"/>
-    <ellipse cx="64" cy="64" rx="42" ry="20" fill="none" stroke="#fdba74" stroke-width="6" transform="rotate(-24 64 64)"/>
-    <circle cx="100" cy="44" r="7" fill="#fdba74"/>
+    <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#f97316">IG</text>
+    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#f97316" opacity="0.55"/>
   </g>
   <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#f8fafc">IGNIS</text>
   <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#f97316">IGNIS: fire safety in microgravity</text>
