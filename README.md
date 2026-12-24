@@ -1,5 +1,7 @@
 # IGNIS — Microgravity Combustion Lab
 
+<p align="center"><img src="brand/banner.svg" alt="IGNIS - IGNIS: fire safety in microgravity" width="100%"></p>
+
 A NASA Space Apps Challenge 2026 project. IGNIS is a mission-control dashboard for microgravity combustion research: live flame visualization, telemetry readouts, and an AI research assistant.
 
 ## Fork
